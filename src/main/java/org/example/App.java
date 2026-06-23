@@ -8,6 +8,6 @@ public class App {
         App app = new App();
         int result = app.add(4,2);
         System.out.println("4+ 2 = " + result);
-        System.out.println("executed  apllication successfully:");
+        System.out.println("exe  cuted  apllication successfully:");
     }
 }
